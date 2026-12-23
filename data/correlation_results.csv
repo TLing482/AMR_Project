@@ -1,0 +1,5 @@
+"Dataset","Method","Sample_Size","Correlation","P_Value"
+"Country-year observations","Pearson",192,0.454909857144291,3.38616760770336e-11
+"Country-year observations","Spearman",192,0.521953903342601,8.24678784542338e-15
+"Country-level averages","Pearson",50,0.464543029709078,0.000677512768923031
+"Country-level averages","Spearman",50,0.40859543817527,0.00322019501912093
